@@ -1,0 +1,80 @@
+
+{% extends 'base.html.twig' %}
+
+{% block title %}Accueil - E-Portfolio de Klément{% endblock %}
+
+{% block body %}
+
+<section class="hero">
+    <div class="container">
+        <div class="hero-content">
+
+            <span class="tag">E-PORTFOLIO • KLÉMENT • BUT RÉSEAUX & TÉLÉCOMMUNICATIONS</span>
+
+            <h1>
+                Bienvenue sur mon<br>
+                <span>e-Portfolio.</span>
+            </h1>
+
+            <p class="hero-description">
+                Je m'appelle Klément et je suis étudiant en BUT Réseaux
+                & Télécommunications. À travers cet e-portfolio, je vous
+                présente mon parcours, mes compétences, mes projets
+                et les expériences qui contribuent à mon évolution.
+            </p>
+
+            <div class="hero-buttons">
+                <a href="{{ path('app_competences') }}" class="btn-primary">
+                    Découvrir mes compétences →
+                </a>
+
+                <a href="#contact" class="btn-secondary">
+                    Me contacter
+                </a>
+            </div>
+
+        </div>
+    </div>
+</section>
+
+<section class="section">
+    <div class="container">
+
+        <h2 class="section-title">À la découverte de mon univers</h2>
+
+        <p class="section-subtitle">
+            Découvrez les différents domaines que j'explore et les
+            connaissances que je développe au fil de ma formation.
+        </p>
+
+        <div class="cards">
+
+            <div class="card">
+                <h3>01 — Réseaux</h3>
+                <p>
+                    Configuration, administration et compréhension
+                    des infrastructures réseaux.
+                </p>
+            </div>
+
+            <div class="card">
+                <h3>02 — Informatique</h3>
+                <p>
+                    Programmation, développement web et découverte
+                    des environnements informatiques.
+                </p>
+            </div>
+
+            <div class="card">
+                <h3>03 — Télécommunications</h3>
+                <p>
+                    Étude des systèmes de communication,
+                    des transmissions et des technologies associées.
+                </p>
+            </div>
+
+        </div>
+    </div>
+</section>
+
+{% endblock %}
