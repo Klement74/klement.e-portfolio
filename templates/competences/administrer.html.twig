@@ -1,0 +1,124 @@
+
+{% extends 'base.html.twig' %}
+
+{% block title %}Administrer - Mon Portfolio{% endblock %}
+
+{% block body %}
+
+<section class="admin-page">
+
+    <div class="admin-container">
+
+        <a href="{{ path('app_competences') }}" class="admin-back">
+            ← Retour aux compétences
+        </a>
+
+        <div class="admin-header">
+            <span class="admin-tag">BUT RÉSEAUX & TÉLÉCOMMUNICATIONS</span>
+
+            <h1>Administrer<span>.</span></h1>
+
+            <p>
+                Administrer les réseaux et les systèmes informatiques,
+                comprendre leur fonctionnement et savoir les configurer.
+            </p>
+        </div>
+
+        <div class="admin-section-heading">
+            <div>
+                <span class="admin-overline">MES APPRENTISSAGES</span>
+                <h2>Apprentissages critiques</h2>
+            </div>
+
+            <span class="admin-count">04 AC</span>
+        </div>
+
+        <div class="admin-grid">
+
+            <article class="admin-card">
+                <div class="admin-card-top">
+                    <span class="admin-number">01</span>
+                    <span class="admin-ac">AC11.01</span>
+                </div>
+
+                <div class="admin-card-icon">⚡</div>
+
+                <h3>Électricité et équipements</h3>
+
+                <p>
+                    Maîtriser les lois fondamentales de l'électricité
+                    afin d'intervenir sur des équipements de réseaux
+                    et télécommunications.
+                </p>
+
+                <div class="admin-card-footer">
+                    <span>Électricité · Équipements</span>
+                </div>
+            </article>
+
+            <article class="admin-card">
+                <div class="admin-card-top">
+                    <span class="admin-number">02</span>
+                    <span class="admin-ac">AC11.02</span>
+                </div>
+
+                <div class="admin-card-icon">⌘</div>
+
+                <h3>Systèmes numériques</h3>
+
+                <p>
+                    Comprendre l'architecture et les fondements des
+                    systèmes numériques, les principes du codage de
+                    l'information, des communications et de l'Internet.
+                </p>
+
+                <div class="admin-card-footer">
+                    <span>Numérique · Internet</span>
+                </div>
+            </article>
+
+            <article class="admin-card">
+                <div class="admin-card-top">
+                    <span class="admin-number">03</span>
+                    <span class="admin-ac">AC11.03</span>
+                </div>
+
+                <div class="admin-card-icon">🌐</div>
+
+                <h3>Configuration réseau</h3>
+
+                <p>
+                    Configurer les fonctions de base du réseau local.
+                </p>
+
+                <div class="admin-card-footer">
+                    <span>Réseau local · Configuration</span>
+                </div>
+            </article>
+
+            <article class="admin-card">
+                <div class="admin-card-top">
+                    <span class="admin-number">04</span>
+                    <span class="admin-ac">AC11.05</span>
+                </div>
+
+                <div class="admin-card-icon">⌕</div>
+
+                <h3>Diagnostic réseau</h3>
+
+                <p>
+                    Savoir identifier les dysfonctionnements du réseau local.
+                </p>
+
+                <div class="admin-card-footer">
+                    <span>Diagnostic · Dépannage</span>
+                </div>
+            </article>
+
+        </div>
+
+    </div>
+
+</section>
+
+{% endblock %}

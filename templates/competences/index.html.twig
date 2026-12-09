@@ -1,38 +1,114 @@
+
 {% extends 'base.html.twig' %}
 
-{% block title %}Compétences{% endblock %}
+{% block title %}Mes compétences{% endblock %}
 
 {% block body %}
-    <h1 class="mb-4">Compétences travaillées</h1>
 
-    <div class="row g-4">
+<section class="section">
+    <div class="container">
 
-        <div class="col-md-4">
-            <div class="card h-100">
-                <div class="card-body">
-                    <h5 class="card-title">Administrer</h5>
-                    <p class="card-text"></p>
-                </div>
+        <span class="tag">BUT RÉSEAUX & TÉLÉCOMMUNICATIONS</span>
+
+        <h1 class="section-title">Mes compétences</h1>
+
+        <p class="section-subtitle">
+            Découvrez les trois grandes compétences développées
+            durant mon BUT Réseaux & Télécommunications.
+        </p>
+
+        {# LES TROIS GRANDES COMPÉTENCES #}
+        <div class="cards competence-grid">
+
+            <div class="card competence-item" id="administrer">
+                <div class="competence-icon">01</div>
+                <h3>Administrer</h3>
+                <p>
+                    Administrer les réseaux et les systèmes informatiques,
+                    comprendre leur fonctionnement et savoir les configurer.
+                </p>
+                <span class="card-link">4 apprentissages critiques ↓</span>
             </div>
+
+            <div class="card competence-item">
+                <div class="competence-icon">02</div>
+                <h3>Connecter</h3>
+                <p>
+                    Mettre en place et comprendre les différentes solutions
+                    de connexion et de communication.
+                </p>
+                <span class="card-link">Bientôt disponible</span>
+            </div>
+
+            <div class="card competence-item">
+                <div class="competence-icon">03</div>
+                <h3>Programmer</h3>
+                <p>
+                    Développer des solutions informatiques et apprendre
+                    à programmer des applications.
+                </p>
+                <span class="card-link">Bientôt disponible</span>
+            </div>
+
         </div>
 
-        <div class="col-md-4">
-            <div class="card h-100">
-                <div class="card-body">
-                    <h5 class="card-title">Connecter</h5>
-                    <p class="card-text"></p>
-                </div>
-            </div>
-        </div>
+        {# APPRENTISSAGES CRITIQUES : ADMINISTRER #}
+        <section class="ac-section">
 
-        <div class="col-md-4">
-            <div class="card h-100">
-                <div class="card-body">
-                    <h5 class="card-title">Programmer</h5>
-                    <p class="card-text"></p>
+            <div class="ac-heading">
+                <div>
+                    <span class="ac-eyebrow">COMPÉTENCE 01</span>
+                    <h2>Administrer</h2>
+                    <p>
+                        Les apprentissages critiques associés à cette compétence.
+                    </p>
                 </div>
+
+                <span class="ac-count">04 AC</span>
             </div>
-        </div>
+
+            <div class="ac-list">
+
+                <article class="ac-item">
+                    <span class="ac-number">AC11.01</span>
+                    <p>
+                        Maîtriser les lois fondamentales de l'électricité afin
+                        d'intervenir sur des équipements de réseaux et télécommunications.
+                    </p>
+                    <span class="ac-arrow">↗</span>
+                </article>
+
+                <article class="ac-item">
+                    <span class="ac-number">AC11.02</span>
+                    <p>
+                        Comprendre l'architecture et les fondements des systèmes
+                        numériques, les principes du codage de l'information,
+                        des communications et de l'Internet.
+                    </p>
+                    <span class="ac-arrow">↗</span>
+                </article>
+
+                <article class="ac-item">
+                    <span class="ac-number">AC11.03</span>
+                    <p>
+                        Configurer les fonctions de base du réseau local.
+                    </p>
+                    <span class="ac-arrow">↗</span>
+                </article>
+
+                <article class="ac-item">
+                    <span class="ac-number">AC11.05</span>
+                    <p>
+                        Savoir identifier les dysfonctionnements du réseau local.
+                    </p>
+                    <span class="ac-arrow">↗</span>
+                </article>
+
+            </div>
+
+        </section>
 
     </div>
+</section>
+
 {% endblock %}
