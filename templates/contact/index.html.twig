@@ -1,0 +1,150 @@
+
+{% extends 'base.html.twig' %}
+
+{% block title %}Me contacter{% endblock %}
+
+{% block body %}
+
+<section class="contact-section">
+    <div class="container">
+
+        <span class="tag">CONTACT</span>
+
+        <h1 class="section-title">
+            Entrons en <span>contact.</span>
+        </h1>
+
+        <p class="section-subtitle">
+            Une question, une opportunité ou simplement envie d'échanger ?
+            N'hésitez pas à me contacter.
+        </p>
+
+        <div class="contact-layout">
+
+            {# COLONNE DE GAUCHE : MES COORDONNÉES #}
+            <div class="contact-info">
+
+                <h2>Mes coordonnées</h2>
+
+                <p class="contact-description">
+                    Actuellement étudiant en BUT Réseaux et Télécommunications,
+                    je suis ouvert aux échanges et aux opportunités professionnelles.
+                </p>
+
+                <div class="contact-item">
+                    <span class="contact-label">Nom et prénom</span>
+                    <p>Klément Devilaine</p>
+                </div>
+
+                <div class="contact-item">
+                    <span class="contact-label">Adresse e-mail</span>
+                    <p>
+                        <a href="mailto:klement.devilaine@gmail.com">
+                            klement.devilaine@gmail.com
+                        </a>
+                    </p>
+                </div>
+
+                <div class="contact-item">
+                    <span class="contact-label">Téléphone</span>
+                    <p>
+                        <a href="tel:0788408711">
+                            07 88 40 87 11
+                        </a>
+                    </p>
+                </div>
+
+                <div class="contact-item">
+                    <span class="contact-label">Localisation</span>
+                    <p>Roanne, Loire (42), France</p>
+                </div>
+
+                <div class="contact-item">
+                    <span class="contact-label">GitHub</span>
+                    <p>
+                        <a href="https://github.com/Klement74"
+                           target="_blank"
+                           rel="noopener noreferrer">
+                            github.com/Klement74 ↗
+                        </a>
+                    </p>
+                </div>
+
+            </div>
+
+            {# COLONNE DE DROITE : FORMULAIRE #}
+            <div class="contact-form-container">
+
+                <h2>Envoyer un message</h2>
+
+                <p>
+                    Vous souhaitez me contacter ? Remplissez le formulaire
+                    ci-dessous pour m'envoyer un message.
+                </p>
+
+                <form action="mailto:klement.devilaine@gmail.com"
+                      method="post"
+                      enctype="text/plain">
+
+                    <div class="form-group">
+                        <label for="nom">Votre nom</label>
+                        <input
+                            type="text"
+                            id="nom"
+                            name="Nom"
+                            placeholder="Votre nom"
+                            required
+                        >
+                    </div>
+
+                    <div class="form-group">
+                        <label for="email">Votre adresse e-mail</label>
+                        <input
+                            type="email"
+                            id="email"
+                            name="Email"
+                            placeholder="votre@email.com"
+                            required
+                        >
+                    </div>
+
+                    <div class="form-group">
+                        <label for="sujet">Sujet</label>
+                        <input
+                            type="text"
+                            id="sujet"
+                            name="Sujet"
+                            placeholder="Objet de votre message"
+                            required
+                        >
+                    </div>
+
+                    <div class="form-group">
+                        <label for="message">Votre message</label>
+                        <textarea
+                            id="message"
+                            name="Message"
+                            rows="5"
+                            placeholder="Écrivez votre message ici..."
+                            required
+                        ></textarea>
+                    </div>
+
+                    <button type="submit" class="btn-primary">
+                        Envoyer le message →
+                    </button>
+
+                </form>
+
+                <p class="contact-note">
+                    Le bouton ouvrira votre logiciel de messagerie.
+                </p>
+
+            </div>
+
+        </div>
+
+    </div>
+</section>
+
+{% endblock %}
