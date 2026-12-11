@@ -1,42 +1,82 @@
 
 <!DOCTYPE html>
 <html lang="fr">
+
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>{% block title %}Mon Portfolio{% endblock %}</title>
+
+    <title>{% block title %}Mon E-Portfolio{% endblock %}</title>
+
+    {# Thème Bootswatch Vapor #}
+    <link rel="stylesheet"
+          href="https://bootswatch.com/5/vapor/bootstrap.min.css">
+
+    {# Style personnalisé du portfolio #}
     <link rel="stylesheet" href="{{ asset('css/style.css') }}">
+
+    {# Polices Google #}
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Poppins:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Poppins:wght@400;500;600;700;800&display=swap"
+          rel="stylesheet">
 </head>
+
 <body>
 
+    {# NAVIGATION #}
     <header class="navbar">
+
         <a href="{{ path('app_accueil') }}" class="logo">
             K<span>.</span>
         </a>
 
         <nav>
-            <a href="{{ path('app_accueil') }}">Accueil</a>
-            <a href="{{ path('app_competences') }}">Compétences</a>
+            <a href="{{ path('app_accueil') }}">
+                Accueil
+            </a>
+
+            <a href="{{ path('app_competences') }}">
+                Compétences
+            </a>
+
+            <a href="{{ path('app_pour_en_savoir_plus') }}">
+                Pour en savoir plus
+            </a>
         </nav>
 
-        <a href="{{ path('app_contact') }}" class="nav-contact">Me contacter ↗</a>
+        <a href="{{ path('app_contact') }}" class="nav-contact">
+            Me contacter ↗
+        </a>
+
     </header>
 
+    {# CONTENU DES PAGES #}
     <main>
         {% block body %}{% endblock %}
     </main>
 
+    {# PIED DE PAGE #}
     <footer id="contact">
-        <p>© {{ "now"|date("Y") }} — Mon Portfolio</p>
-        <p>Réalisé avec Symfony</p>
+
+        <p>
+            © {{ "now"|date("Y") }} Klément Devilaine.
+            Tous droits réservés.
+        </p>
+
+        <p>
+            E-Portfolio réalisé dans le cadre du BUT
+            Réseaux et Télécommunications avec Symfony.
+        </p>
+
     </footer>
 
-    <!-- Curseur personnalisé circuit électronique -->
+    {# CURSEUR PERSONNALISÉ CIRCUIT ÉLECTRONIQUE #}
     <div class="custom-cursor" id="customCursor">
+
         <svg viewBox="0 0 40 40" width="38" height="38">
+
             <path d="M5 3 L5 29 L12 22 L18 35 L24 32 L18 19 L29 19 Z"
                   fill="#101d32"
                   stroke="#35c8ff"
@@ -51,9 +91,12 @@
 
             <circle cx="21" cy="6" r="2" fill="#35c8ff"/>
             <circle cx="20" cy="19" r="2" fill="#35c8ff"/>
+
         </svg>
+
     </div>
 
+    {# SCRIPT DU CURSEUR #}
     <script>
     document.addEventListener('DOMContentLoaded', () => {
 

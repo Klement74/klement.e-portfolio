@@ -930,3 +930,136 @@ body *::after {
         padding: 21px;
     }
 }
+
+/* =========================================
+   PAGE MES LOISIRS
+========================================= */
+
+.loisirs-section {
+    padding: 90px 0 110px;
+}
+
+.loisirs-section .section-title span {
+    color: var(--purple-light);
+}
+
+.loisirs-section .section-subtitle {
+    max-width: 700px;
+    line-height: 1.8;
+    margin-bottom: 50px;
+}
+
+.loisirs-grid {
+    display: grid;
+    grid-template-columns: repeat(6, minmax(0, 1fr));
+    gap: 25px;
+}
+
+.loisir-card {
+    grid-column: span 2;
+    padding: 30px;
+    background: linear-gradient(145deg, #191523, #100e18);
+    border: 1px solid rgba(152, 92, 255, 0.22);
+    border-radius: 18px;
+    transition: 0.3s ease;
+}
+
+.loisir-card:nth-child(4) {
+    grid-column: 2 / span 2;
+}
+
+.loisir-card:nth-child(5) {
+    grid-column: 4 / span 2;
+}
+
+.loisir-card:hover {
+    transform: translateY(-6px);
+    border-color: var(--purple);
+    box-shadow: 0 12px 35px rgba(152, 92, 255, 0.12);
+}
+
+.loisir-icon {
+    width: 58px;
+    height: 58px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 28px;
+    background: rgba(152, 92, 255, 0.13);
+    border-radius: 14px;
+    margin-bottom: 24px;
+}
+
+.loisir-category {
+    display: block;
+    color: var(--purple-light);
+    font-size: 11px;
+    font-weight: 700;
+    letter-spacing: 1.5px;
+    margin-bottom: 10px;
+}
+
+.loisir-card h2 {
+    color: var(--text);
+    font-family: 'Poppins', sans-serif;
+    font-size: 21px;
+    margin-bottom: 13px;
+}
+
+.loisir-card p {
+    color: var(--text-muted);
+    font-size: 14px;
+    line-height: 1.8;
+    margin: 0;
+}
+
+@media (max-width: 900px) {
+    .loisirs-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+
+    .loisir-card,
+    .loisir-card:nth-child(4),
+    .loisir-card:nth-child(5) {
+        grid-column: auto;
+    }
+}
+
+@media (max-width: 600px) {
+    .loisirs-section {
+        padding: 55px 0 75px;
+    }
+
+    .loisirs-grid {
+        grid-template-columns: 1fr;
+    }
+}
+.hero h1 span {
+    background: none !important;
+    background-color: transparent !important;
+    box-shadow: none !important;
+}
+.hero h1,
+.hero h1 span {
+    text-shadow: none !important;
+    filter: none !important;
+    box-shadow: none !important;
+}
+.btn-strava {
+    display: inline-flex;
+    align-items: center;
+    gap: 10px;
+    background: #FC4C02;
+    color: white;
+    padding: 12px 20px;
+    border-radius: 10px;
+    text-decoration: none;
+    font-weight: 600;
+    transition: 0.3s;
+}
+
+.btn-strava:hover {
+    background: #e34400;
+    color: white;
+    transform: translateY(-3px);
+}

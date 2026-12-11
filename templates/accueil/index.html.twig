@@ -23,6 +23,11 @@
                 et les expériences qui contribuent à mon évolution.
             </p>
 
+            <p class="hero-description">
+                <strong>Formation :</strong> BUT Réseaux & Télécommunications<br>
+                <strong>Groupe de TP :</strong> B2
+            </p>
+
             <div class="hero-buttons">
                 <a href="{{ path('app_competences') }}" class="btn-primary">
                     Découvrir mes compétences →
@@ -77,5 +82,27 @@
     </div>
 </section>
 
-{% endblock %}
+{# Container Bootswatch demandé dans le cahier des charges #}
+<section class="container py-5">
+    <div class="card border-primary shadow-lg">
+        <div class="card-body text-center p-4 p-md-5">
 
+            <span class="badge bg-primary mb-3">DÉCOUVREZ-MOI</span>
+
+            <h2 class="card-title mb-3">Pour en savoir plus</h2>
+
+            <p class="card-text mb-4">
+                Au-delà de ma formation en Réseaux et Télécommunications,
+                découvrez mes loisirs, mes passions et les activités
+                qui occupent mon quotidien.
+            </p>
+
+            <a href="{{ path('app_pour_en_savoir_plus') }}" class="btn btn-primary btn-lg">
+                Découvrir mes passions →
+            </a>
+
+        </div>
+    </div>
+</section>
+
+{% endblock %}

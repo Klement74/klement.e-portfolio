@@ -1,0 +1,91 @@
+
+{% extends 'base.html.twig' %}
+
+{% block title %}Mes loisirs{% endblock %}
+
+{% block body %}
+
+<section class="loisirs-section">
+    <div class="container">
+
+        <span class="tag">EN DEHORS DES COURS</span>
+
+        <h1 class="section-title">
+            Mes <span>loisirs.</span>
+        </h1>
+
+        <p class="section-subtitle">
+            En dehors de mes études, je consacre du temps à différentes
+            activités sportives et ludiques qui me permettent de me
+            dépasser, de réfléchir et de partager des moments avec les autres.
+        </p>
+
+        <div class="loisirs-grid">
+
+            <article class="loisir-card">
+                <div class="loisir-icon">🏃</div>
+                <span class="loisir-category">SPORT</span>
+                <h2>Course à pied</h2>
+                <p>
+                    La course à pied me permet de développer mon endurance,
+                    de suivre ma progression et de me fixer de nouveaux objectifs.
+                </p>
+
+                <a href="https://strava.app.link/592ipJokM8b"
+                   target="_blank"
+                   rel="noopener noreferrer"
+                   class="btn-strava">
+                    <i class="bi bi-activity"></i>
+                    Voir mon profil Strava
+                </a>
+            </article>
+
+            <article class="loisir-card">
+                <div class="loisir-icon">💪</div>
+                <span class="loisir-category">SPORT</span>
+                <h2>Street workout</h2>
+                <p>
+                    Cette activité me permet de travailler ma force,
+                    ma maîtrise du corps et ma régularité à travers
+                    différents exercices.
+                </p>
+            </article>
+
+            <article class="loisir-card">
+                <div class="loisir-icon">🎾</div>
+                <span class="loisir-category">COMPÉTITION</span>
+                <h2>Padel</h2>
+                <p>
+                    Je participe à des tournois de padel. J'apprécie
+                    l'esprit de compétition, la stratégie et le jeu en équipe.
+                </p>
+            </article>
+
+            <article class="loisir-card">
+                <div class="loisir-icon">🎲</div>
+                <span class="loisir-category">RÉFLEXION</span>
+                <h2>Jeux de société</h2>
+                <p>
+                    Les jeux de société font appel à la réflexion,
+                    à la logique et à la stratégie, tout en permettant
+                    de partager des moments conviviaux.
+                </p>
+            </article>
+
+            <article class="loisir-card">
+                <div class="loisir-icon">🎮</div>
+                <span class="loisir-category">NUMÉRIQUE</span>
+                <h2>Jeux vidéo</h2>
+                <p>
+                    Les jeux vidéo me permettent de découvrir différents
+                    univers et d'apprécier des activités faisant parfois
+                    appel à la réflexion, à la stratégie et à la coopération.
+                </p>
+            </article>
+
+        </div>
+
+    </div>
+</section>
+
+{% endblock %}
