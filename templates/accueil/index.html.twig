@@ -9,14 +9,18 @@
     <div class="container">
         <div class="hero-content">
 
-            <span class="tag">E-PORTFOLIO • KLÉMENT • BUT RÉSEAUX & TÉLÉCOMMUNICATIONS</span>
+            <span class="tag" data-fr="E-PORTFOLIO • KLÉMENT • BUT RÉSEAUX & TÉLÉCOMMUNICATIONS" data-en="E-PORTFOLIO • KLÉMENT • NETWORKS & TELECOMMUNICATIONS">
+                E-PORTFOLIO • KLÉMENT • BUT RÉSEAUX & TÉLÉCOMMUNICATIONS
+            </span>
 
             <h1>
-                Bienvenue sur mon<br>
-                <span>e-Portfolio.</span>
+                <span data-fr="Bienvenue sur mon" data-en="Welcome to my">Bienvenue sur mon</span><br>
+                <span data-fr="e-Portfolio." data-en="e-Portfolio.">e-Portfolio.</span>
             </h1>
 
-            <p class="hero-description">
+            <p class="hero-description"
+               data-fr="Je m'appelle Klément et je suis étudiant en BUT Réseaux & Télécommunications. À travers cet e-portfolio, je vous présente mon parcours, mes compétences, mes projets et les expériences qui contribuent à mon évolution."
+               data-en="My name is Klément and I am a first-year student in Networks and Telecommunications. Through this e-portfolio, I present my background, skills, projects and experiences that contribute to my development.">
                 Je m'appelle Klément et je suis étudiant en BUT Réseaux
                 & Télécommunications. À travers cet e-portfolio, je vous
                 présente mon parcours, mes compétences, mes projets
@@ -24,16 +28,22 @@
             </p>
 
             <p class="hero-description">
-                <strong>Formation :</strong> BUT Réseaux & Télécommunications<br>
-                <strong>Groupe de TP :</strong> B2
+                <strong data-fr="Formation :" data-en="Course:">Formation :</strong>
+                <span data-fr="BUT Réseaux & Télécommunications" data-en="Networks and Telecommunications">BUT Réseaux & Télécommunications</span><br>
+                <strong data-fr="Groupe de TP :" data-en="Practical class group:">Groupe de TP :</strong>
+                B2
             </p>
 
             <div class="hero-buttons">
-                <a href="{{ path('app_competences') }}" class="btn-primary">
+                <a href="{{ path('app_competences') }}" class="btn-primary"
+                   data-fr="Découvrir mes compétences →"
+                   data-en="Discover my skills →">
                     Découvrir mes compétences →
                 </a>
 
-                <a href="{{ path('app_contact') }}" class="btn btn-outline">
+                <a href="{{ path('app_contact') }}" class="btn btn-outline"
+                   data-fr="Me contacter →"
+                   data-en="Contact me →">
                     Me contacter →
                 </a>
             </div>
@@ -45,9 +55,15 @@
 <section class="section">
     <div class="container">
 
-        <h2 class="section-title">À la découverte de mon univers</h2>
+        <h2 class="section-title"
+            data-fr="À la découverte de mon univers"
+            data-en="Discover my world">
+            À la découverte de mon univers
+        </h2>
 
-        <p class="section-subtitle">
+        <p class="section-subtitle"
+           data-fr="Découvrez les différents domaines que j'explore et les connaissances que je développe au fil de ma formation."
+           data-en="Discover the different fields I explore and the knowledge I develop throughout my studies.">
             Découvrez les différents domaines que j'explore et les
             connaissances que je développe au fil de ma formation.
         </p>
@@ -55,24 +71,27 @@
         <div class="cards">
 
             <div class="card">
-                <h3>01 — Réseaux</h3>
-                <p>
+                <h3 data-fr="01 — Réseaux" data-en="01 — Networks">01 — Réseaux</h3>
+                <p data-fr="Configuration, administration et compréhension des infrastructures réseaux."
+                   data-en="Configuration, administration and understanding of network infrastructures.">
                     Configuration, administration et compréhension
                     des infrastructures réseaux.
                 </p>
             </div>
 
             <div class="card">
-                <h3>02 — Informatique</h3>
-                <p>
+                <h3 data-fr="02 — Informatique" data-en="02 — IT">02 — Informatique</h3>
+                <p data-fr="Programmation, développement web et découverte des environnements informatiques."
+                   data-en="Programming, web development and discovering IT environments.">
                     Programmation, développement web et découverte
                     des environnements informatiques.
                 </p>
             </div>
 
             <div class="card">
-                <h3>03 — Télécommunications</h3>
-                <p>
+                <h3 data-fr="03 — Télécommunications" data-en="03 — Telecommunications">03 — Télécommunications</h3>
+                <p data-fr="Étude des systèmes de communication, des transmissions et des technologies associées."
+                   data-en="Study of communication systems, transmissions and related technologies.">
                     Étude des systèmes de communication,
                     des transmissions et des technologies associées.
                 </p>
@@ -87,17 +106,29 @@
     <div class="card border-primary shadow-lg">
         <div class="card-body text-center p-4 p-md-5">
 
-            <span class="badge bg-primary mb-3">DÉCOUVREZ-MOI</span>
+            <span class="badge bg-primary mb-3"
+                  data-fr="DÉCOUVREZ-MOI"
+                  data-en="GET TO KNOW ME">
+                DÉCOUVREZ-MOI
+            </span>
 
-            <h2 class="card-title mb-3">Pour en savoir plus</h2>
+            <h2 class="card-title mb-3"
+                data-fr="Pour en savoir plus"
+                data-en="Learn more about me">
+                Pour en savoir plus
+            </h2>
 
-            <p class="card-text mb-4">
+            <p class="card-text mb-4"
+               data-fr="Au-delà de ma formation en Réseaux et Télécommunications, découvrez mes loisirs, mes passions et les activités qui occupent mon quotidien."
+               data-en="Beyond my studies in Networks and Telecommunications, discover my hobbies, interests and the activities that are part of my everyday life.">
                 Au-delà de ma formation en Réseaux et Télécommunications,
                 découvrez mes loisirs, mes passions et les activités
                 qui occupent mon quotidien.
             </p>
 
-            <a href="{{ path('app_pour_en_savoir_plus') }}" class="btn btn-primary btn-lg">
+            <a href="{{ path('app_pour_en_savoir_plus') }}" class="btn btn-primary btn-lg"
+               data-fr="Découvrir mes passions →"
+               data-en="Discover my interests →">
                 Découvrir mes passions →
             </a>
 

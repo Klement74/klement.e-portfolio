@@ -1,0 +1,48 @@
+
+{% extends 'base.html.twig' %}
+
+{% block title %}Mon CV - Klément Devilaine{% endblock %}
+
+{% block body %}
+
+<section class="cv-page">
+    <div class="cv-container">
+
+        <a href="{{ path('app_accueil') }}" class="cv-back">
+            ← Retour à l'accueil
+        </a>
+
+        <div class="cv-header">
+            <span class="cv-tag">MON PARCOURS PROFESSIONNEL</span>
+            <h1>Mon <span>CV.</span></h1>
+            <p>
+                Découvrez mon parcours, mes compétences et mon projet
+                professionnel dans le domaine des réseaux et de la cybersécurité.
+            </p>
+        </div>
+
+        <div class="cv-actions">
+            <a href="{{ asset('documents/cv-klement-devilaine.pdf') }}"
+               download
+               class="cv-button">
+                ↓ Télécharger mon CV
+            </a>
+
+            <button onclick="document.getElementById('cv-pdf').contentWindow.print()"
+                    class="cv-button cv-button-secondary">
+                Imprimer mon CV
+            </button>
+        </div>
+
+        <div class="cv-viewer">
+            <iframe
+                id="cv-pdf"
+                src="{{ asset('documents/cv-klement-devilaine.pdf') }}#toolbar=1&view=FitH"
+                title="Mon CV">
+            </iframe>
+        </div>
+
+    </div>
+</section>
+
+{% endblock %}

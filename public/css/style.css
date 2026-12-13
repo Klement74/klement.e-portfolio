@@ -1423,3 +1423,144 @@ body *::after {
     color: white;
     transform: translateY(-2px);
 }
+
+/* PAGE CV */
+
+.cv-page {
+    min-height: 100vh;
+    padding: 70px 25px 100px;
+    background: #08080c;
+    color: #f5f2fa;
+}
+
+.cv-container {
+    max-width: 1100px;
+    margin: 0 auto;
+}
+
+.cv-back {
+    display: inline-block;
+    margin-bottom: 45px;
+    color: #b58aff;
+    text-decoration: none;
+}
+
+.cv-back:hover {
+    color: white;
+}
+
+.cv-header {
+    max-width: 750px;
+    margin-bottom: 35px;
+}
+
+.cv-tag {
+    color: #b58aff;
+    font-size: .75rem;
+    font-weight: 700;
+    letter-spacing: 2px;
+}
+
+.cv-header h1 {
+    margin: 18px 0;
+    font-size: clamp(3rem, 7vw, 5rem);
+    font-weight: 800;
+    letter-spacing: -3px;
+}
+
+.cv-header h1 span {
+    color: #985cff;
+}
+
+.cv-header p {
+    color: #aaa5b5;
+    font-size: 1.05rem;
+    line-height: 1.8;
+}
+
+.cv-actions {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 15px;
+    margin: 30px 0;
+}
+
+.cv-button {
+    display: inline-block;
+    padding: 13px 22px;
+    border: 1px solid #985cff;
+    border-radius: 8px;
+    background: #985cff;
+    color: white;
+    font: inherit;
+    font-weight: 600;
+    text-decoration: none;
+    cursor: pointer;
+    transition: .2s ease;
+}
+
+.cv-button:hover {
+    background: #7d42df;
+    color: white;
+    transform: translateY(-2px);
+}
+
+.cv-button-secondary {
+    background: transparent;
+    color: #c5a5ff;
+}
+
+.cv-button-secondary:hover {
+    background: #191323;
+}
+
+.cv-viewer {
+    width: 100%;
+    height: 1100px;
+    overflow: hidden;
+    border: 1px solid #292532;
+    border-radius: 14px;
+    background: #111117;
+}
+
+.cv-viewer iframe {
+    display: block;
+    width: 100%;
+    height: 100%;
+    border: none;
+}
+
+/* BOUTON DE TRADUCTION FR / EN */
+
+.navbar-actions {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+}
+
+.language-toggle {
+    padding: 8px 13px;
+    border: 1px solid #985cff;
+    border-radius: 8px;
+    background: transparent;
+    color: #b58aff;
+    font-weight: 700;
+    cursor: pointer;
+    transition: 0.2s ease;
+}
+
+.language-toggle:hover {
+    background: #985cff;
+    color: white;
+    transform: translateY(-2px);
+}
+
+@media (max-width: 700px) {
+    .navbar-actions {
+        gap: 6px;
+    }
+
+    .language-toggle {
+        margin: 0;
+    }
+}

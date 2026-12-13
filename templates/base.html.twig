@@ -33,22 +33,44 @@
         </a>
 
         <nav>
-            <a href="{{ path('app_accueil') }}">
+            <a href="{{ path('app_accueil') }}"
+               data-fr="Accueil"
+               data-en="Home">
                 Accueil
             </a>
 
-            <a href="{{ path('app_competences') }}">
+            <a href="{{ path('app_competences') }}"
+               data-fr="Compétences"
+               data-en="Skills">
                 Compétences
             </a>
 
-            <a href="{{ path('app_pour_en_savoir_plus') }}">
+            <a href="{{ path('app_cv') }}"
+               data-fr="Mon CV"
+               data-en="My CV">
+                Mon CV
+            </a>
+
+            <a href="{{ path('app_pour_en_savoir_plus') }}"
+               data-fr="Pour en savoir plus"
+               data-en="About me">
                 Pour en savoir plus
             </a>
         </nav>
 
-        <a href="{{ path('app_contact') }}" class="nav-contact">
-            Me contacter ↗
-        </a>
+        <div class="navbar-actions">
+
+            <button type="button" id="language-toggle" class="language-toggle">
+                EN
+            </button>
+
+            <a href="{{ path('app_contact') }}" class="nav-contact"
+               data-fr="Me contacter ↗"
+               data-en="Contact me ↗">
+                Me contacter ↗
+            </a>
+
+        </div>
 
     </header>
 
@@ -134,6 +156,41 @@
         document.addEventListener('mouseenter', () => {
             cursor.style.opacity = '1';
         });
+
+    });
+    </script>
+
+    {# TRADUCTION FR / EN #}
+    <script>
+    document.addEventListener('DOMContentLoaded', () => {
+
+        const button = document.getElementById('language-toggle');
+
+        if (!button) return;
+
+        let language = localStorage.getItem('portfolio-language') || 'fr';
+
+        function translatePage() {
+
+            document.querySelectorAll('[data-fr][data-en]').forEach(element => {
+                element.textContent = element.getAttribute('data-' + language);
+            });
+
+            document.documentElement.lang = language;
+
+            button.textContent = language === 'fr' ? 'EN' : 'FR';
+        }
+
+        button.addEventListener('click', () => {
+
+            language = language === 'fr' ? 'en' : 'fr';
+
+            localStorage.setItem('portfolio-language', language);
+
+            translatePage();
+        });
+
+        translatePage();
 
     });
     </script>
