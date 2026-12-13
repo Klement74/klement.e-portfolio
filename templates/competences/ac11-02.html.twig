@@ -1,0 +1,113 @@
+
+{% extends 'base.html.twig' %}
+
+{% block title %}AC11.02 - Systèmes numériques et communications{% endblock %}
+
+{% block body %}
+
+<section class="ac-detail">
+
+    <a href="{{ path('app_administrer') }}" class="ac-back">
+        ← Retour à Administrer
+    </a>
+
+    <header class="ac-hero">
+        <span class="ac-tag">BUT RÉSEAUX & TÉLÉCOMMUNICATIONS · AC11.02</span>
+        <h1>Systèmes numériques et communications<span>.</span></h1>
+        <p>
+            Comprendre l'architecture et les fondements des systèmes numériques,
+            les principes du codage de l'information, des communications et de l'Internet.
+        </p>
+    </header>
+
+    <div class="ac-block">
+        <h2>01. Ce que j'ai réalisé</h2>
+
+        <div class="ac-columns">
+
+            <div class="ac-proof">
+                <h3>📡 Analyse avec Wireshark</h3>
+                <p>
+                    Observation et analyse des échanges réseau à l'aide de Wireshark.
+                    Identification des messages ICMP Echo Request et Echo Reply,
+                    des adresses IP source et destination ainsi que de la table ARP.
+                </p>
+                <img src="{{ asset('images/competences/administrer/ac11-02/wireshark.png') }}"
+                     alt="Capture Wireshark des communications réseau">
+            </div>
+
+            <div class="ac-proof">
+                <h3>🌐 Simulation avec Packet Tracer</h3>
+                <p>
+                    Mise en place et étude d'une architecture réseau comprenant
+                    un réseau local (LAN), une passerelle et des services Internet.
+                    Observation du fonctionnement du DNS et du protocole HTTP.
+                </p>
+                <img src="{{ asset('images/competences/administrer/ac11-02/packet-tracer.png') }}"
+                     alt="Simulation réseau Packet Tracer">
+            </div>
+
+        </div>
+    </div>
+
+    <div class="ac-block">
+        <h2>02. Ce que j'ai appris</h2>
+
+        <div class="ac-columns">
+
+            <div class="ac-proof">
+                <h3>Analyse des communications</h3>
+                <p>
+                    Identifier les échanges ICMP, comprendre le rôle des messages
+                    Echo Request et Echo Reply et repérer les adresses IP utilisées.
+                    Comprendre également le rôle de la table ARP.
+                </p>
+            </div>
+
+            <div class="ac-proof">
+                <h3>Fonctionnement d'Internet</h3>
+                <p>
+                    Comprendre le rôle d'un réseau LAN, d'une passerelle et
+                    des services DNS et HTTP dans la communication entre
+                    un réseau local et Internet.
+                </p>
+            </div>
+
+        </div>
+    </div>
+
+    <div class="ac-block">
+        <h2>03. Mon analyse réflexive</h2>
+        <p>
+            Analyse réflexive à compléter.
+        </p>
+    </div>
+
+    <div class="ac-block">
+        <h2>04. Mon autoévaluation</h2>
+
+        <div class="ac-columns">
+            <div>
+                <h3>Maîtrise de l'AC11.02</h3>
+                <p>
+                    Je suis capable d'identifier certains échanges réseau
+                    et de comprendre les principaux éléments d'une architecture
+                    réseau et les services Internet étudiés.
+                    Je dois encore approfondir ces connaissances pour gagner
+                    en autonomie.
+                </p>
+            </div>
+
+            <div>
+                <h3>2 / 5</h3>
+                <div class="ac-progress">
+                    <div class="ac-progress-fill" style="width: 40%;"></div>
+                </div>
+                <p>Autoévaluation personnelle</p>
+            </div>
+        </div>
+    </div>
+
+</section>
+
+{% endblock %}

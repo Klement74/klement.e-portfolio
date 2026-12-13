@@ -6,7 +6,6 @@
 {% block body %}
 
 <section class="admin-page">
-
     <div class="admin-container">
 
         <a href="{{ path('app_competences') }}" class="admin-back">
@@ -35,7 +34,9 @@
 
         <div class="admin-grid">
 
-            <article class="admin-card">
+            {# AC11.01 #}
+            <a href="{{ path('app_ac1101') }}" class="admin-card admin-card-link">
+
                 <div class="admin-card-top">
                     <span class="admin-number">01</span>
                     <span class="admin-ac">AC11.01</span>
@@ -54,9 +55,12 @@
                 <div class="admin-card-footer">
                     <span>Électricité · Équipements</span>
                 </div>
-            </article>
 
-            <article class="admin-card">
+            </a>
+
+            {# AC11.02 #}
+            <a href="{{ path('app_ac1102') }}" class="admin-card admin-card-link">
+
                 <div class="admin-card-top">
                     <span class="admin-number">02</span>
                     <span class="admin-ac">AC11.02</span>
@@ -67,17 +71,19 @@
                 <h3>Systèmes numériques</h3>
 
                 <p>
-                    Comprendre l'architecture et les fondements des
-                    systèmes numériques, les principes du codage de
-                    l'information, des communications et de l'Internet.
+                    Comprendre l'architecture et les fondements des systèmes numériques,
+                    les principes du codage de l'information, des communications et de l'Internet.
                 </p>
 
                 <div class="admin-card-footer">
-                    <span>Numérique · Internet</span>
+                    <span>Numérique · Communications · Internet</span>
                 </div>
-            </article>
 
-            <article class="admin-card">
+            </a>
+
+            {# AC11.03 #}
+            <a href="{{ path('app_ac1103') }}" class="admin-card admin-card-link">
+
                 <div class="admin-card-top">
                     <span class="admin-number">03</span>
                     <span class="admin-ac">AC11.03</span>
@@ -88,15 +94,19 @@
                 <h3>Configuration réseau</h3>
 
                 <p>
-                    Configurer les fonctions de base du réseau local.
+                    Configurer les fonctions de base du réseau local
+                    et vérifier le bon fonctionnement des équipements.
                 </p>
 
                 <div class="admin-card-footer">
-                    <span>Réseau local · Configuration</span>
+                    <span>Routeurs · Configuration · Connectivité</span>
                 </div>
-            </article>
 
-            <article class="admin-card">
+            </a>
+
+            {# AC11.05 #}
+            <a href="{{ path('app_ac1105') }}" class="admin-card admin-card-link">
+
                 <div class="admin-card-top">
                     <span class="admin-number">04</span>
                     <span class="admin-ac">AC11.05</span>
@@ -107,18 +117,18 @@
                 <h3>Diagnostic réseau</h3>
 
                 <p>
-                    Savoir identifier les dysfonctionnements du réseau local.
+                    Identifier les dysfonctionnements du réseau local
+                    et interpréter les résultats des mesures.
                 </p>
 
                 <div class="admin-card-footer">
-                    <span>Diagnostic · Dépannage</span>
+                    <span>Diagnostic · Mesures · Câblage</span>
                 </div>
-            </article>
+
+            </a>
 
         </div>
-
     </div>
-
 </section>
 
 {% endblock %}

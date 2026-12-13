@@ -1063,3 +1063,363 @@ body *::after {
     color: white;
     transform: translateY(-3px);
 }
+
+/* Barre d'autoévaluation des AC */
+
+.ac-progress {
+    width: 100%;
+    height: 10px;
+    background: #292532;
+    border-radius: 20px;
+    overflow: hidden;
+    margin: 18px 0;
+}
+
+.ac-progress-fill {
+    width: 80%;
+    height: 100%;
+    background: linear-gradient(90deg, #985cff, #b58aff);
+    border-radius: 20px;
+}
+.admin-card-link {
+    display: block;
+    color: inherit;
+    text-decoration: none;
+    cursor: pointer;
+}
+
+.admin-card-link:hover {
+    color: inherit;
+    transform: translateY(-4px);
+}
+/* =================================
+   PAGE DETAILLEE DES APPRENTISSAGES
+================================= */
+
+.ac-detail {
+    max-width: 1100px;
+    margin: auto;
+    padding: 70px 25px 100px;
+    color: var(--text, #f5f2fa);
+}
+
+.ac-back {
+    display: inline-block;
+    color: var(--purple-light, #b58aff);
+    text-decoration: none;
+    margin-bottom: 45px;
+}
+
+.ac-hero {
+    margin-bottom: 55px;
+}
+
+.ac-tag {
+    color: var(--purple-light, #b58aff);
+    font-size: 12px;
+    font-weight: 700;
+    letter-spacing: 2px;
+}
+
+.ac-hero h1 {
+    font-size: clamp(32px, 5vw, 48px);
+    margin: 15px 0;
+}
+
+.ac-hero p,
+.ac-block p {
+    color: var(--text-muted, #aaa4b5);
+    line-height: 1.8;
+}
+
+.ac-block {
+    margin-top: 40px;
+    padding: 30px;
+    background: #111117;
+    border: 1px solid #292532;
+    border-radius: 16px;
+}
+
+.ac-block h2 {
+    font-size: 24px;
+    margin-bottom: 22px;
+}
+
+.ac-block h3 {
+    font-size: 18px;
+    margin-bottom: 12px;
+}
+
+.ac-columns {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 20px;
+}
+
+.ac-proof {
+    background: #191923;
+    border: 1px solid #30283e;
+    border-radius: 12px;
+    padding: 22px;
+}
+
+.ac-proof img {
+    width: 100%;
+    border-radius: 10px;
+    margin-top: 15px;
+}
+
+.ac-progress {
+    width: 100%;
+    height: 10px;
+    background: #292532;
+    border-radius: 20px;
+    overflow: hidden;
+    margin: 20px 0;
+}
+
+.ac-progress-fill {
+    width: 80%;
+    height: 100%;
+    background: linear-gradient(90deg, #985cff, #b58aff);
+    border-radius: 20px;
+}
+
+@media (max-width: 700px) {
+    .ac-columns {
+        grid-template-columns: 1fr;
+    }
+
+    .ac-detail {
+        padding: 45px 18px 70px;
+    }
+
+    .ac-block {
+        padding: 22px;
+    }
+}
+
+/* =====================================
+   PAGE ADMINISTRER
+===================================== */
+
+.admin-page {
+    min-height: 100vh;
+    padding: 70px 25px 100px;
+    background: #08080c;
+    color: #f5f2fa;
+}
+
+.admin-container {
+    max-width: 1150px;
+    margin: 0 auto;
+}
+
+/* Retour */
+
+.admin-back {
+    display: inline-block;
+    margin-bottom: 45px;
+    color: #b58aff;
+    text-decoration: none;
+    transition: color 0.2s ease;
+}
+
+.admin-back:hover {
+    color: #ffffff;
+}
+
+/* En-tête */
+
+.admin-header {
+    max-width: 750px;
+    margin-bottom: 75px;
+}
+
+.admin-tag,
+.admin-overline {
+    display: inline-block;
+    color: #b58aff;
+    font-size: 0.75rem;
+    font-weight: 700;
+    letter-spacing: 2px;
+}
+
+.admin-header h1 {
+    margin: 18px 0;
+    font-size: clamp(3rem, 7vw, 5rem);
+    font-weight: 800;
+    letter-spacing: -3px;
+}
+
+.admin-header h1 span {
+    color: #985cff;
+}
+
+.admin-header p {
+    max-width: 650px;
+    color: #aaa5b5;
+    font-size: 1.05rem;
+    line-height: 1.8;
+}
+
+/* Titre de section */
+
+.admin-section-heading {
+    display: flex;
+    align-items: end;
+    justify-content: space-between;
+    gap: 20px;
+    margin-bottom: 25px;
+}
+
+.admin-section-heading h2 {
+    margin: 10px 0 0;
+    font-size: 1.8rem;
+    font-weight: 700;
+}
+
+.admin-count {
+    color: #aaa5b5;
+    font-size: 0.85rem;
+    letter-spacing: 1px;
+}
+
+/* Grille */
+
+.admin-grid {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 22px;
+}
+
+/* Cartes */
+
+.admin-card {
+    display: flex;
+    flex-direction: column;
+    min-height: 300px;
+    padding: 28px;
+    background: #111117;
+    border: 1px solid #292532;
+    border-radius: 16px;
+    color: #f5f2fa;
+    text-decoration: none;
+    transition: transform 0.25s ease, border-color 0.25s ease, background 0.25s ease;
+}
+
+.admin-card:hover {
+    transform: translateY(-5px);
+    border-color: #985cff;
+    background: #15121c;
+}
+
+/* Carte cliquable */
+
+.admin-card-link {
+    cursor: pointer;
+}
+
+.admin-card-link:hover {
+    color: #f5f2fa;
+    text-decoration: none;
+}
+
+/* Haut de carte */
+
+.admin-card-top {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+.admin-number {
+    color: #777181;
+    font-size: 0.85rem;
+}
+
+.admin-ac {
+    padding: 6px 11px;
+    border: 1px solid #49336a;
+    border-radius: 6px;
+    color: #c5a5ff;
+    font-size: 0.8rem;
+    font-weight: 700;
+}
+
+/* Icône */
+
+.admin-card-icon {
+    margin: 25px 0 15px;
+    color: #b58aff;
+    font-size: 2rem;
+}
+
+/* Contenu */
+
+.admin-card h3 {
+    margin: 0 0 12px;
+    font-size: 1.3rem;
+    font-weight: 700;
+}
+
+.admin-card p {
+    margin: 0;
+    color: #aaa5b5;
+    font-size: 0.95rem;
+    line-height: 1.7;
+}
+
+/* Pied de carte */
+
+.admin-card-footer {
+    margin-top: auto;
+    padding-top: 25px;
+    color: #b58aff;
+    font-size: 0.8rem;
+}
+
+/* Responsive */
+
+@media (max-width: 700px) {
+    .admin-page {
+        padding: 45px 18px 70px;
+    }
+
+    .admin-header {
+        margin-bottom: 50px;
+    }
+
+    .admin-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .admin-card {
+        min-height: 270px;
+    }
+
+    .admin-section-heading h2 {
+        font-size: 1.4rem;
+    }
+}
+.admin-access {
+    margin-top: 25px;
+    margin-bottom: 65px;
+}
+
+.btn-admin-access {
+    display: inline-block;
+    padding: 13px 22px;
+    background: #985cff;
+    color: white;
+    border-radius: 8px;
+    text-decoration: none;
+    font-weight: 600;
+    transition: 0.2s ease;
+}
+
+.btn-admin-access:hover {
+    background: #b58aff;
+    color: white;
+    transform: translateY(-2px);
+}

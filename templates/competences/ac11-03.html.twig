@@ -1,0 +1,113 @@
+
+{% extends 'base.html.twig' %}
+
+{% block title %}AC11.03 - Configuration réseau{% endblock %}
+
+{% block body %}
+
+<section class="ac-detail">
+
+    <a href="{{ path('app_administrer') }}" class="ac-back">
+        ← Retour à Administrer
+    </a>
+
+    <header class="ac-hero">
+        <span class="ac-tag">BUT RÉSEAUX & TÉLÉCOMMUNICATIONS · AC11.03</span>
+        <h1>Configuration réseau<span>.</span></h1>
+        <p>
+            Configurer les fonctions de base du réseau local
+            et vérifier le bon fonctionnement des équipements.
+        </p>
+    </header>
+
+    <div class="ac-block">
+        <h2>01. Ce que j'ai réalisé</h2>
+
+        <div class="ac-columns">
+
+            <div class="ac-proof">
+                <h3>⚙️ Configuration des routeurs</h3>
+                <p>
+                    Réalisation de la configuration des fonctions de base
+                    de plusieurs routeurs afin de mettre en place
+                    une architecture réseau fonctionnelle.
+                </p>
+                <img src="{{ asset('images/competences/administrer/ac11-03/configuration-routeurs.png') }}"
+                     alt="Configuration de plusieurs routeurs">
+            </div>
+
+            <div class="ac-proof">
+                <h3>📡 Vérification de la connectivité</h3>
+                <p>
+                    Vérification de la configuration appliquée à l'aide
+                    de captures et réalisation de tests avec la commande
+                    ping afin de contrôler la validité de la connectivité
+                    entre les équipements.
+                </p>
+                <img src="{{ asset('images/competences/administrer/ac11-03/verification-ping.png') }}"
+                     alt="Vérification de la connectivité avec ping">
+            </div>
+
+        </div>
+    </div>
+
+    <div class="ac-block">
+        <h2>02. Ce que j'ai appris</h2>
+
+        <div class="ac-columns">
+
+            <div class="ac-proof">
+                <h3>Configuration des équipements</h3>
+                <p>
+                    Appliquer les configurations de base sur plusieurs
+                    routeurs afin de permettre leur intégration
+                    dans une architecture réseau.
+                </p>
+            </div>
+
+            <div class="ac-proof">
+                <h3>Tests et vérifications</h3>
+                <p>
+                    Vérifier les paramètres configurés et utiliser
+                    la commande ping pour tester la connectivité
+                    entre les équipements du réseau.
+                </p>
+            </div>
+
+        </div>
+    </div>
+
+    <div class="ac-block">
+        <h2>03. Mon analyse réflexive</h2>
+        <p>
+            Analyse réflexive à compléter.
+        </p>
+    </div>
+
+    <div class="ac-block">
+        <h2>04. Mon autoévaluation</h2>
+
+        <div class="ac-columns">
+            <div>
+                <h3>Maîtrise de l'AC11.03</h3>
+                <p>
+                    Je suis capable de réaliser une configuration de base
+                    sur plusieurs routeurs et de vérifier son fonctionnement
+                    à l'aide de tests de connectivité. Je dois encore
+                    approfondir ma maîtrise de ces configurations.
+                </p>
+            </div>
+
+            <div>
+                <h3>2 / 5</h3>
+                <div class="ac-progress">
+                    <div class="ac-progress-fill" style="width: 40%;"></div>
+                </div>
+                <p>Autoévaluation personnelle</p>
+            </div>
+        </div>
+    </div>
+
+</section>
+
+{% endblock %}

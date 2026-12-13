@@ -1,0 +1,113 @@
+
+{% extends 'base.html.twig' %}
+
+{% block title %}AC11.05 - Diagnostic réseau{% endblock %}
+
+{% block body %}
+
+<section class="ac-detail">
+
+    <a href="{{ path('app_administrer') }}" class="ac-back">
+        ← Retour à Administrer
+    </a>
+
+    <header class="ac-hero">
+        <span class="ac-tag">BUT RÉSEAUX & TÉLÉCOMMUNICATIONS · AC11.05</span>
+        <h1>Diagnostic réseau<span>.</span></h1>
+        <p>
+            Identifier les dysfonctionnements du réseau local
+            et savoir les signaler à partir de mesures et de vérifications.
+        </p>
+    </header>
+
+    <div class="ac-block">
+        <h2>01. Ce que j'ai réalisé</h2>
+
+        <div class="ac-columns">
+
+            <div class="ac-proof">
+                <h3>🔌 Test de câblage cuivre</h3>
+                <p>
+                    Réalisation de tests sur plusieurs prises réseau
+                    dans le cadre d'une recette de câblage cuivre,
+                    à l'aide de matériel de mesure professionnel.
+                </p>
+                <img src="{{ asset('images/competences/administrer/ac11-05/test-prise.png') }}"
+                     alt="Test d'une prise réseau">
+            </div>
+
+            <div class="ac-proof">
+                <h3>⚠️ Identification d'un défaut</h3>
+                <p>
+                    Observation d'une continuité incorrecte sur l'une
+                    des prises réseau testées. Cette mesure a permis
+                    de mettre en évidence une anomalie dans le câblage.
+                </p>
+                <img src="{{ asset('images/competences/administrer/ac11-05/defaut-continuite.png') }}"
+                     alt="Résultat du test montrant une continuité incorrecte">
+            </div>
+
+        </div>
+    </div>
+
+    <div class="ac-block">
+        <h2>02. Ce que j'ai appris</h2>
+
+        <div class="ac-columns">
+
+            <div class="ac-proof">
+                <h3>Utilisation du matériel professionnel</h3>
+                <p>
+                    Pratiquer des mesures sur des installations réseau
+                    en utilisant du matériel professionnel adapté
+                    à la vérification des câblages cuivre.
+                </p>
+            </div>
+
+            <div class="ac-proof">
+                <h3>Identification des anomalies</h3>
+                <p>
+                    Interpréter les résultats des mesures,
+                    repérer une continuité incorrecte et identifier
+                    un défaut pouvant perturber le fonctionnement
+                    d'une liaison réseau.
+                </p>
+            </div>
+
+        </div>
+    </div>
+
+    <div class="ac-block">
+        <h2>03. Mon analyse réflexive</h2>
+        <p>
+            Analyse réflexive à compléter.
+        </p>
+    </div>
+
+    <div class="ac-block">
+        <h2>04. Mon autoévaluation</h2>
+
+        <div class="ac-columns">
+            <div>
+                <h3>Maîtrise de l'AC11.05</h3>
+                <p>
+                    Je suis capable d'utiliser du matériel de mesure
+                    professionnel pour contrôler une liaison réseau
+                    et d'identifier une anomalie à partir des résultats
+                    obtenus. Je maîtrise globalement cette activité.
+                </p>
+            </div>
+
+            <div>
+                <h3>4 / 5</h3>
+                <div class="ac-progress">
+                    <div class="ac-progress-fill" style="width: 80%;"></div>
+                </div>
+                <p>Autoévaluation personnelle</p>
+            </div>
+        </div>
+    </div>
+
+</section>
+
+{% endblock %}

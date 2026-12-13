@@ -1,0 +1,107 @@
+
+{% extends 'base.html.twig' %}
+
+{% block title %}AC11.01 - Recette de câblage cuivre{% endblock %}
+
+{% block body %}
+
+<section class="ac-detail">
+
+    <a href="{{ path('app_administrer') }}" class="ac-back">
+        ← Retour à Administrer
+    </a>
+
+    <header class="ac-hero">
+        <span class="ac-tag">BUT RÉSEAUX & TÉLÉCOMMUNICATIONS · AC11.01</span>
+        <h1>Recette de câblage cuivre<span>.</span></h1>
+        <p>
+            Vérifier la qualité et les caractéristiques des liaisons
+            réseau à l'aide d'un dispositif de test.
+        </p>
+    </header>
+
+    <div class="ac-block">
+        <h2>01. Ce que j'ai réalisé</h2>
+
+        <div class="ac-columns">
+            <div class="ac-proof">
+                <h3>🔌 Câblage et tests</h3>
+                <p>
+                    Réalisation de câblages cuivre, prise en main du
+                    CableIQ, tests de continuité et vérification
+                    du bon câblage des prises.
+                </p>
+                <img src="{{ asset('images/competences/administrer/ac11-01/cable-iq.jpg') }}"
+                     alt="Dispositif CableIQ">
+            </div>
+
+            <div class="ac-proof">
+                <h3>📊 Analyse des résultats</h3>
+                <p>
+                    Regroupement des mesures dans un tableur afin
+                    de visualiser les caractéristiques des liaisons
+                    et leurs capacités de transmission.
+                </p>
+                <img src="{{ asset('images/competences/administrer/ac11-01/resultats-tableur.png') }}"
+                     alt="Tableur des résultats">
+            </div>
+        </div>
+    </div>
+
+    <div class="ac-block">
+        <h2>02. Ce que j'ai appris</h2>
+
+        <div class="ac-columns">
+            <div class="ac-proof">
+                <h3>Utilisation du CableIQ</h3>
+                <p>
+                    Utiliser les différentes fonctions de test
+                    pour contrôler une liaison cuivre.
+                </p>
+            </div>
+
+            <div class="ac-proof">
+                <h3>Caractéristiques réseau</h3>
+                <p>
+                    Identifier la continuité, le type de câblage
+                    et les capacités de transmission Ethernet.
+                </p>
+            </div>
+        </div>
+    </div>
+
+    <div class="ac-block">
+        <h2>03. Mon bilan</h2>
+        <p>
+            Avant l'activité, j'appréhendais la prise en main du CableIQ.
+            Finalement, son utilisation s'est révélée fluide et rapide.
+            Cette partie de la SAE a été réalisée en une séance de deux
+            heures, alors que deux séances étaient prévues.
+        </p>
+    </div>
+
+    <div class="ac-block">
+        <h2>04. Mon autoévaluation</h2>
+
+        <div class="ac-columns">
+            <div>
+                <h3>Maîtrise de l'AC11.01</h3>
+                <p>
+                    Bonne maîtrise de l'activité, avec encore
+                    des possibilités de progression.
+                </p>
+            </div>
+
+            <div>
+                <h3>4 / 5</h3>
+                <div class="ac-progress">
+                    <div class="ac-progress-fill"></div>
+                </div>
+                <p>Autoévaluation personnelle</p>
+            </div>
+        </div>
+    </div>
+
+</section>
+
+{% endblock %}
