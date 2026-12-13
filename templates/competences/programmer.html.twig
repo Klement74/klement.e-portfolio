@@ -1,0 +1,112 @@
+
+{% extends 'base.html.twig' %}
+
+{% block title %}Programmer - Mon Portfolio{% endblock %}
+
+{% block body %}
+
+<section class="admin-page">
+    <div class="admin-container">
+
+        <a href="{{ path('app_competences') }}" class="admin-back">
+            ← Retour aux compétences
+        </a>
+
+        <div class="admin-header">
+            <span class="admin-tag">BUT RÉSEAUX & TÉLÉCOMMUNICATIONS</span>
+
+            <h1>Programmer<span>.</span></h1>
+
+            <p>
+                Développer des programmes et utiliser différents outils
+                informatiques pour concevoir, tester et améliorer
+                des solutions adaptées aux besoins.
+            </p>
+        </div>
+
+        <div class="admin-section-heading">
+            <div>
+                <span class="admin-overline">MES APPRENTISSAGES</span>
+                <h2>Apprentissages critiques</h2>
+            </div>
+
+            <span class="admin-count">03 AC</span>
+        </div>
+
+        <div class="admin-grid">
+
+            {# AC13.01 #}
+            <a href="{{ path('app_ac1301') }}" class="admin-card admin-card-link">
+
+                <div class="admin-card-top">
+                    <span class="admin-number">01</span>
+                    <span class="admin-ac">AC13.01</span>
+                </div>
+
+                <div class="admin-card-icon">⌘</div>
+
+                <h3>Maîtrise des outils informatiques</h3>
+
+                <p>
+                    Utiliser différents environnements et outils
+                    informatiques pour configurer des réseaux,
+                    créer des machines virtuelles et programmer.
+                </p>
+
+                <div class="admin-card-footer">
+                    <span>Packet Tracer · VirtualBox · VS Code</span>
+                </div>
+
+            </a>
+
+            {# AC13.02 #}
+            <a href="{{ path('app_ac1302') }}" class="admin-card admin-card-link">
+
+                <div class="admin-card-top">
+                    <span class="admin-number">02</span>
+                    <span class="admin-ac">AC13.02</span>
+                </div>
+
+                <div class="admin-card-icon">{" "}</div>
+
+                <h3>Programmation et codage</h3>
+
+                <p>
+                    Lire, exécuter, corriger et modifier un programme
+                    afin de répondre à un objectif précis.
+                </p>
+
+                <div class="admin-card-footer">
+                    <span>Python · Calcul · Algorithmique</span>
+                </div>
+
+            </a>
+
+            {# AC13.05 #}
+            <a href="{{ path('app_ac1305') }}" class="admin-card admin-card-link">
+
+                <div class="admin-card-top">
+                    <span class="admin-number">03</span>
+                    <span class="admin-ac">AC13.05</span>
+                </div>
+
+                <div class="admin-card-icon">⌕</div>
+
+                <h3>Gestion et traitement des données</h3>
+
+                <p>
+                    Manipuler et traiter des données à l'aide
+                    d'un programme et de mécanismes adaptés.
+                </p>
+
+                <div class="admin-card-footer">
+                    <span>Python · Chaînes de caractères · Conditions</span>
+                </div>
+
+            </a>
+
+        </div>
+    </div>
+</section>
+
+{% endblock %}

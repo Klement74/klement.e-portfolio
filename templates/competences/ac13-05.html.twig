@@ -1,0 +1,81 @@
+
+{% extends 'base.html.twig' %}
+
+{% block title %}AC13.05 - Traitement des données{% endblock %}
+
+{% block body %}
+
+<section class="ac-detail">
+    <div class="admin-container">
+
+        <a href="{{ path('app_programmer') }}" class="ac-back">
+            ← Retour à Programmer
+        </a>
+
+        <div class="ac-hero">
+            <span class="admin-tag">APPRENTISSAGE CRITIQUE · AC13.05</span>
+            <h1>Traiter et manipuler des données<span>.</span></h1>
+            <p>
+                Utiliser des mécanismes de programmation pour analyser
+                et traiter des informations.
+            </p>
+        </div>
+
+        <div class="ac-block">
+            <h2>Ce que j'ai réalisé</h2>
+            <p>
+                J'ai réalisé un programme Python permettant de déterminer
+                si un mot est un palindrome, c'est-à-dire s'il se lit
+                de la même manière dans les deux sens.
+            </p>
+            <p>
+                Le programme analyse le mot saisi et compare ses caractères
+                afin de déterminer s'il correspond à la définition
+                d'un palindrome.
+            </p>
+        </div>
+
+        <div class="ac-block">
+            <h2>Ma preuve</h2>
+
+            <div class="ac-columns">
+                <div class="ac-proof">
+                    <img src="{{ asset('images/competences/programmer/ac13-05/palindrome.png') }}"
+                         alt="Programme Python de vérification d'un palindrome">
+                    <h3>Programme de vérification d'un palindrome</h3>
+                    <p>
+                        Programme Python utilisant les conditions
+                        et la manipulation des chaînes de caractères
+                        pour vérifier si un mot est un palindrome.
+                    </p>
+                </div>
+            </div>
+        </div>
+
+        <div class="ac-block">
+            <h2>Ce que j'ai appris</h2>
+            <p>
+                Cette activité m'a permis de travailler l'algorithmique,
+                les conditions et la manipulation des chaînes de caractères.
+                J'ai également appris à comparer et traiter des données
+                pour obtenir un résultat à partir d'une saisie utilisateur.
+            </p>
+        </div>
+
+        <div class="ac-block">
+            <h2>Mon analyse réflexive</h2>
+            <p>Analyse réflexive à compléter.</p>
+        </div>
+
+        <div class="ac-block">
+            <h2>Mon autoévaluation</h2>
+            <div class="ac-progress">
+                <div class="ac-progress-fill" style="width: 40%;"></div>
+            </div>
+            <p>Niveau d'acquisition : 2/5</p>
+        </div>
+
+    </div>
+</section>
+
+{% endblock %}

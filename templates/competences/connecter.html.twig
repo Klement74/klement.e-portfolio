@@ -1,0 +1,88 @@
+
+{% extends 'base.html.twig' %}
+
+{% block title %}Connecter - Mon Portfolio{% endblock %}
+
+{% block body %}
+
+<section class="admin-page">
+    <div class="admin-container">
+
+        <a href="{{ path('app_competences') }}" class="admin-back">
+            ← Retour aux compétences
+        </a>
+
+        <div class="admin-header">
+            <span class="admin-tag">BUT RÉSEAUX & TÉLÉCOMMUNICATIONS</span>
+
+            <h1>Connecter<span>.</span></h1>
+
+            <p>
+                Connecter les entreprises et les usagers,
+                comprendre les signaux et savoir communiquer
+                avec différents interlocuteurs.
+            </p>
+        </div>
+
+        <div class="admin-section-heading">
+            <div>
+                <span class="admin-overline">MES APPRENTISSAGES</span>
+                <h2>Apprentissages critiques</h2>
+            </div>
+
+            <span class="admin-count">02 AC</span>
+        </div>
+
+        <div class="admin-grid">
+
+            {# AC12.01 #}
+            <a href="{{ path('app_ac1201') }}" class="admin-card admin-card-link">
+
+                <div class="admin-card-top">
+                    <span class="admin-number">01</span>
+                    <span class="admin-ac">AC12.01</span>
+                </div>
+
+                <div class="admin-card-icon">〰</div>
+
+                <h3>Mesure et analyse des signaux</h3>
+
+                <p>
+                    Mesurer et analyser les signaux afin de comprendre
+                    leur comportement et leurs caractéristiques.
+                </p>
+
+                <div class="admin-card-footer">
+                    <span>Wi-Fi · AirCheck G2 · Mesures</span>
+                </div>
+
+            </a>
+
+            {# AC12.05 #}
+            <a href="{{ path('app_ac1205') }}" class="admin-card admin-card-link">
+
+                <div class="admin-card-top">
+                    <span class="admin-number">02</span>
+                    <span class="admin-ac">AC12.05</span>
+                </div>
+
+                <div class="admin-card-icon">✉</div>
+
+                <h3>Communication professionnelle</h3>
+
+                <p>
+                    Communiquer avec un client ou un collaborateur
+                    et adapter son discours à son interlocuteur.
+                </p>
+
+                <div class="admin-card-footer">
+                    <span>Communication · Devis · Rédaction</span>
+                </div>
+
+            </a>
+
+        </div>
+    </div>
+</section>
+
+{% endblock %}

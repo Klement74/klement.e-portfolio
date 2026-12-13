@@ -1,0 +1,85 @@
+
+{% extends 'base.html.twig' %}
+
+{% block title %}AC12.05 - Communication professionnelle{% endblock %}
+
+{% block body %}
+
+<section class="ac-detail">
+    <div class="admin-container">
+
+        <a href="{{ path('app_connecter') }}" class="ac-back">
+            ← Retour à Connecter
+        </a>
+
+        <div class="ac-hero">
+            <span class="admin-tag">APPRENTISSAGE CRITIQUE · AC12.05</span>
+            <h1>Communiquer avec un tiers<span>.</span></h1>
+            <p>
+                Adapter son discours et sa rédaction à son interlocuteur
+                dans un contexte professionnel.
+            </p>
+        </div>
+
+        <div class="ac-block">
+            <h2>Ce que j'ai réalisé</h2>
+            <p>
+                Dans le cadre de cette activité, j'ai réalisé un devis
+                professionnel. Ce travail m'a demandé de présenter
+                clairement les prestations et les informations nécessaires
+                afin que le client puisse comprendre la proposition.
+            </p>
+            <p>
+                J'ai donc dû adapter ma rédaction à un contexte professionnel,
+                en utilisant un vocabulaire adapté tout en restant clair
+                et compréhensible pour le client.
+            </p>
+        </div>
+
+        <div class="ac-block">
+            <h2>Ma preuve</h2>
+
+            <div class="ac-columns">
+                <div class="ac-proof">
+                    <img src="{{ asset('images/competences/connecter/ac12-05/devis.png') }}"
+                         alt="Exemple de devis professionnel">
+                    <h3>Réalisation d'un devis</h3>
+                    <p>
+                        Document présentant le travail réalisé
+                        et la manière de communiquer une proposition
+                        dans un cadre professionnel.
+                    </p>
+                </div>
+            </div>
+        </div>
+
+        <div class="ac-block">
+            <h2>Ce que j'ai appris</h2>
+            <p>
+                Cette activité m'a permis de comprendre l'importance
+                d'une communication professionnelle claire et structurée.
+                J'ai appris à organiser les informations d'un devis
+                et à adapter mon vocabulaire pour qu'il soit accessible
+                à un client.
+            </p>
+        </div>
+
+        <div class="ac-block">
+            <h2>Mon analyse réflexive</h2>
+            <p>
+                Analyse réflexive à compléter.
+            </p>
+        </div>
+
+        <div class="ac-block">
+            <h2>Mon autoévaluation</h2>
+            <div class="ac-progress">
+                <div class="ac-progress-fill" style="width: 60%;"></div>
+            </div>
+            <p>Niveau d'acquisition : 3/5</p>
+        </div>
+
+    </div>
+</section>
+
+{% endblock %}

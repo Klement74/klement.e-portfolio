@@ -1,0 +1,81 @@
+
+{% extends 'base.html.twig' %}
+
+{% block title %}AC13.02 - Programmation{% endblock %}
+
+{% block body %}
+
+<section class="ac-detail">
+    <div class="admin-container">
+
+        <a href="{{ path('app_programmer') }}" class="ac-back">
+            ← Retour à Programmer
+        </a>
+
+        <div class="ac-hero">
+            <span class="admin-tag">APPRENTISSAGE CRITIQUE · AC13.02</span>
+            <h1>Lire, exécuter, corriger et modifier un programme<span>.</span></h1>
+            <p>
+                Concevoir et tester un programme Python répondant
+                à un problème de calcul.
+            </p>
+        </div>
+
+        <div class="ac-block">
+            <h2>Ce que j'ai réalisé</h2>
+            <p>
+                J'ai réalisé un programme en Python permettant de calculer
+                une moyenne pondérée à partir de plusieurs notes et de
+                leurs coefficients respectifs.
+            </p>
+            <p>
+                Ce travail m'a demandé de traduire une méthode de calcul
+                en instructions informatiques, puis de tester le programme
+                afin de vérifier la cohérence du résultat obtenu.
+            </p>
+        </div>
+
+        <div class="ac-block">
+            <h2>Ma preuve</h2>
+
+            <div class="ac-columns">
+                <div class="ac-proof">
+                    <img src="{{ asset('images/competences/programmer/ac13-02/moyenne-ponderee.png') }}"
+                         alt="Programme Python de calcul de moyenne pondérée">
+                    <h3>Calcul d'une moyenne pondérée</h3>
+                    <p>
+                        Programme Python utilisant les notes
+                        et leurs coefficients pour obtenir
+                        une moyenne pondérée.
+                    </p>
+                </div>
+            </div>
+        </div>
+
+        <div class="ac-block">
+            <h2>Ce que j'ai appris</h2>
+            <p>
+                Cette activité m'a permis de mettre en pratique
+                les bases de la programmation Python, de comprendre
+                comment organiser des instructions et de vérifier
+                le résultat d'un programme.
+            </p>
+        </div>
+
+        <div class="ac-block">
+            <h2>Mon analyse réflexive</h2>
+            <p>Analyse réflexive à compléter.</p>
+        </div>
+
+        <div class="ac-block">
+            <h2>Mon autoévaluation</h2>
+            <div class="ac-progress">
+                <div class="ac-progress-fill" style="width: 40%;"></div>
+            </div>
+            <p>Niveau d'acquisition : 2/5</p>
+        </div>
+
+    </div>
+</section>
+
+{% endblock %}

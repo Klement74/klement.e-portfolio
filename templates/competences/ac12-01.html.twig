@@ -1,0 +1,95 @@
+
+{% extends 'base.html.twig' %}
+
+{% block title %}AC12.01 - Mesure des signaux{% endblock %}
+
+{% block body %}
+
+<section class="ac-detail">
+    <div class="admin-container">
+
+        <a href="{{ path('app_connecter') }}" class="ac-back">
+            ← Retour à Connecter
+        </a>
+
+        <div class="ac-hero">
+            <span class="admin-tag">APPRENTISSAGE CRITIQUE · AC12.01</span>
+            <h1>Mesurer et analyser les signaux<span>.</span></h1>
+            <p>
+                Mesurer et analyser la couverture Wi-Fi à l'aide
+                d'un équipement professionnel.
+            </p>
+        </div>
+
+        <div class="ac-block">
+            <h2>Ce que j'ai réalisé</h2>
+            <p>
+                Lors de cette activité, j'ai utilisé le dispositif AirCheck G2
+                afin de scanner les réseaux Wi-Fi et de mesurer la couverture
+                sans fil dans différents bâtiments de l'IUT.
+            </p>
+            <p>
+                Les différentes mesures réalisées ont ensuite été regroupées
+                dans un tableau récapitulatif afin de comparer les résultats
+                obtenus selon les bâtiments.
+            </p>
+        </div>
+
+        <div class="ac-block">
+            <h2>Mes preuves</h2>
+
+            <div class="ac-columns">
+
+                <div class="ac-proof">
+                    <img src="{{ asset('images/competences/connecter/ac12-01/aircheck-g2.png') }}"
+                         alt="Utilisation du dispositif AirCheck G2">
+                    <h3>Utilisation de l'AirCheck G2</h3>
+                    <p>
+                        Photo de l'utilisation de l'appareil lors
+                        des mesures de couverture Wi-Fi à l'IUT.
+                    </p>
+                </div>
+
+                <div class="ac-proof">
+                    <img src="{{ asset('images/competences/connecter/ac12-01/tableau-mesures.png') }}"
+                         alt="Tableau récapitulatif des mesures Wi-Fi">
+                    <h3>Tableau des mesures</h3>
+                    <p>
+                        Tableau regroupant les différentes mesures
+                        réalisées dans plusieurs bâtiments de l'IUT.
+                    </p>
+                </div>
+
+            </div>
+        </div>
+
+        <div class="ac-block">
+            <h2>Ce que j'ai appris</h2>
+            <p>
+                Cette activité m'a permis de découvrir l'utilisation
+                d'un appareil professionnel de mesure Wi-Fi, de scanner
+                les réseaux sans fil et d'exploiter les résultats obtenus.
+                J'ai également appris à organiser les mesures dans un
+                tableau afin de faciliter leur comparaison.
+            </p>
+        </div>
+
+        <div class="ac-block">
+            <h2>Mon analyse réflexive</h2>
+            <p>
+                Analyse réflexive à compléter.
+            </p>
+        </div>
+
+        <div class="ac-block">
+            <h2>Mon autoévaluation</h2>
+            <div class="ac-progress">
+                <div class="ac-progress-fill" style="width: 60%;"></div>
+            </div>
+            <p>Niveau d'acquisition : 3/5</p>
+        </div>
+
+    </div>
+</section>
+
+{% endblock %}

@@ -1,0 +1,120 @@
+
+{% extends 'base.html.twig' %}
+
+{% block title %}AC13.01 - Outils informatiques{% endblock %}
+
+{% block body %}
+
+<section class="ac-detail">
+    <div class="admin-container">
+
+        <a href="{{ path('app_programmer') }}" class="ac-back">
+            ← Retour à Programmer
+        </a>
+
+        <div class="ac-hero">
+            <span class="admin-tag">APPRENTISSAGE CRITIQUE · AC13.01</span>
+            <h1>Utiliser un système informatique et ses outils<span>.</span></h1>
+            <p>
+                Découvrir et maîtriser différents environnements
+                informatiques utilisés en réseaux et programmation.
+            </p>
+        </div>
+
+        <div class="ac-block">
+            <h2>Ce que j'ai réalisé</h2>
+            <p>
+                Au cours de ma formation, j'ai appris à utiliser plusieurs
+                outils informatiques complémentaires :
+            </p>
+            <ul>
+                <li>
+                    <strong>Cisco Packet Tracer :</strong>
+                    configuration virtuelle de réseaux et de machines,
+                    tests de connectivité entre des PC et des serveurs,
+                    ainsi que modification d'une page web.
+                </li>
+                <li>
+                    <strong>VirtualBox :</strong>
+                    création et utilisation de machines virtuelles
+                    fonctionnant sous Ubuntu.
+                </li>
+                <li>
+                    <strong>Visual Studio Code :</strong>
+                    écriture, exécution et vérification de programmes
+                    en Python et en langage C.
+                </li>
+            </ul>
+        </div>
+
+        <div class="ac-block">
+            <h2>Mes preuves</h2>
+
+            <div class="ac-columns">
+
+                <div class="ac-proof">
+                    <img src="{{ asset('images/competences/programmer/ac13-01/packet-tracer.png') }}"
+                         alt="Configuration réseau sur Packet Tracer">
+                    <h3>Cisco Packet Tracer</h3>
+                    <p>
+                        Configuration d'un réseau virtuel, tests
+                        de connectivité entre les équipements
+                        et modification d'une page web.
+                    </p>
+                </div>
+
+                <div class="ac-proof">
+                    <img src="{{ asset('images/competences/programmer/ac13-01/virtualbox.png') }}"
+                         alt="Machine virtuelle Ubuntu sur VirtualBox">
+                    <h3>VirtualBox et Ubuntu</h3>
+                    <p>
+                        Création et utilisation d'une machine virtuelle
+                        avec le système d'exploitation Ubuntu.
+                    </p>
+                </div>
+
+                <div class="ac-proof">
+                    <img src="{{ asset('images/competences/programmer/ac13-01/vscode.png') }}"
+                         alt="Programmation dans Visual Studio Code">
+                    <h3>Visual Studio Code</h3>
+                    <p>
+                        Écriture et vérification de programmes
+                        en Python et en langage C.
+                    </p>
+                </div>
+
+            </div>
+        </div>
+
+        <div class="ac-block">
+            <h2>Ce que j'ai appris</h2>
+            <p>
+                Ces activités m'ont permis de prendre en main plusieurs
+                outils essentiels en informatique. J'ai appris à configurer
+                un réseau virtuel, à créer une machine virtuelle sous Ubuntu
+                et à utiliser un éditeur de code pour développer et tester
+                des programmes.
+            </p>
+            <p>
+                J'ai également travaillé avec les listes, les conditions,
+                les boucles et la validation des données en programmation.
+            </p>
+        </div>
+
+        <div class="ac-block">
+            <h2>Mon analyse réflexive</h2>
+            <p>Analyse réflexive à compléter.</p>
+        </div>
+
+        <div class="ac-block">
+            <h2>Mon autoévaluation</h2>
+            <div class="ac-progress">
+                <div class="ac-progress-fill" style="width: 40%;"></div>
+            </div>
+            <p>Niveau d'acquisition : 2/5</p>
+        </div>
+
+    </div>
+</section>
+
+{% endblock %}
