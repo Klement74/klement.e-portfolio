@@ -1604,3 +1604,9 @@ body *::after {
     margin-top: 20px;
     border-radius: 12px;
 }
+.back-to-top {
+    position: fixed;
+    bottom: 25px;
+    right: 25px;
+    z-index: 1000;
+}
