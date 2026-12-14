@@ -1564,3 +1564,43 @@ body *::after {
         margin: 0;
     }
 }
+.preuves-section {
+    margin-top: 60px;
+}
+
+.preuves-section h2 {
+    margin-bottom: 25px;
+}
+
+.preuves-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    gap: 25px;
+}
+
+.preuve-card {
+    background: #191923;
+    border: 1px solid #985cff;
+    border-radius: 15px;
+    padding: 18px;
+}
+
+.preuve-card img {
+    width: 100%;
+    height: 220px;
+    object-fit: contain;
+    border-radius: 10px;
+    background: #08080c;
+}
+
+.preuve-card h3 {
+    margin-top: 15px;
+}
+.ac-proof-image {
+    display: block;
+    width: 100%;
+    max-height: 280px;
+    object-fit: contain;
+    margin-top: 20px;
+    border-radius: 12px;
+}
